@@ -1,8 +1,12 @@
 # Hi there, I'm André 👋
 
-Mechanical engineer, developer, and photographer based in Germany — born and
-raised in Évora, Portugal. I mostly work in the rail and transport space, and I
-like building useful things (and, occasionally, pointless ones).
+Hey, I'm André, a mechanical engineer, developer, and photographer based in Germany,
+born and raised in Évora, Portugal. I’ve mostly been working in the rail/transport space.
+I'm interested in building useful things (sometimes also pointless things).
+
+I’m really into public transportation and how it can make cities more fair, more livable,
+and less dependent on cars. I’ve done work with Deutsche Bahn, BVG Berlin, Alstom (Bombardier),
+and the UK Department for Transport.
 
 I'm currently at **[Incremental Solutions](https://incrementalsolutions.co.uk/)**,
 a railway solutions company in York. Previously I've done work with Deutsche Bahn,
@@ -13,7 +17,7 @@ transport**, **self-hosting**, **open source**, **energy**, **local
 infrastructure**, and **film photography**. Basically anything that gives people
 more ownership over the things they depend on.
 
-🌍 More at **[andreweigel.me](https://andreweigel.me)**
+Get to see more of me over at **[andreweigel.me](https://andreweigel.me)**
 
 ### A few things I've built
 
